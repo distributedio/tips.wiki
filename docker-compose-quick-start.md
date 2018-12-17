@@ -14,7 +14,7 @@ Download tidb-docker-compose.
 git clone https://github.com/tipsio/tips.git
 ```
 
-Change the directory to tidb-docker-compose and get the latest TiDB Docker Images:
+Change the directory to tips-docker-compose and get the latest Tips Docker Images:
 
 ```
 cd  && docker-compose pull
