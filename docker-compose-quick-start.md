@@ -8,7 +8,7 @@ Make sure you have installed the following items on your machine:
  
 ## Deploy Tips using Docker Compose
 
-Download tidb-docker-compose.
+Download tips-docker-compose.
 
 ```
 git clone https://github.com/tipsio/tips.git
